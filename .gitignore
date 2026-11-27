@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+results/
+s3/
+cache/
+*.f16
+*.f32
+*.npz
+*.zip
